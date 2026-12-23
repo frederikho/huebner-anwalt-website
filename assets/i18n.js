@@ -5,7 +5,7 @@
   function detectLang() {
     var saved = localStorage.getItem(STORAGE_KEY);
     if (saved === 'de' || saved === 'en') return saved;
-    return (navigator.language || '').toLowerCase().indexOf('en') === 0 ? 'en' : 'de';
+    return 'de'; /* Standard ist Deutsch, unabhängig vom Browser (auch für Suchmaschinen) */
   }
 
   function applyLang(lang) {

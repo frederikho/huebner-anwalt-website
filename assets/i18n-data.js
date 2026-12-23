@@ -3,8 +3,8 @@ window.I18N = {
 
 index: {
   "meta.title": {
-    de: "Rechtsanwalt Dr. jur. Andreas Hübner — Von Beginn an in guten Händen",
-    en: "Advocate Dr. jur. Andreas Hübner — In Good Hands From the Very Start"
+    de: "Rechtsanwalt in Malta und Frankfurt — Dr. jur. Andreas Hübner",
+    en: "Advocate in Malta and Frankfurt — Dr. jur. Andreas Hübner"
   },
   "meta.description": {
     de: "Rechtsanwalt und Mediator Dr. jur. Andreas Hübner — Vertragsrecht, Immobilienrecht, Familien- und Erbrecht. Kanzlei in Mosta (Malta) und Frankfurt am Main. Seit 1995.",
@@ -18,7 +18,7 @@ index: {
   "nav.honorar": { de: "Honorar", en: "Fees" },
   "nav.kontakt": { de: "Kontakt", en: "Contact" },
 
-  "hero.eyebrow": { de: "Rechtsanwalt &amp; Mediator · seit 1995", en: "Advocate &amp; Mediator · since 1995" },
+  "hero.eyebrow": { de: "Rechtsanwalt &amp; Mediator in Malta und Frankfurt", en: "Advocate &amp; Mediator in Malta and Frankfurt" },
   "hero.h1": { de: "Von Beginn an <em>in guten Händen.</em>", en: "In good hands <em>from the very start.</em>" },
   "hero.lede": {
     de: "Mein Anspruch ist eine vollumfängliche Mandatsbetreuung: ein Anwalt Ihres Vertrauens, auf den Sie sich zu jeder Zeit und in jeder Situation verlassen können — in Deutschland und auf Malta.",
@@ -157,6 +157,20 @@ index: {
   },
   "fee.l2": { de: "Bei Vorliegen der rechtlichen Voraussetzungen kann ein Erfolgshonorar vereinbart werden.", en: "Where the legal requirements are met, a contingency fee arrangement can be agreed." },
   "fee.l3": { de: "Abrechnung mit Rechtsschutzversicherungen ist möglich.", en: "Billing through legal expense insurance is possible." },
+
+  "faq.eyebrow": { de: "Kurz beantwortet", en: "In brief" },
+  "faq.h2": { de: "Häufige Fragen", en: "Frequently Asked Questions" },
+  "faq.intro": { de: "Allgemeine Informationen — sie ersetzen keine Beratung im Einzelfall.", en: "General information — it does not replace advice on your individual case." },
+  "faq.q1": { de: "Was kostet es, einen Vertrag vom Anwalt prüfen zu lassen?", en: "What does it cost to have a contract reviewed by a lawyer?" },
+  "faq.a1": { de: "Die Kosten richten sich nach Umfang und Schwierigkeit des Vertrags. Mein Stundensatz beträgt 190 €; im Regelfall bleibt das Honorar im Rahmen des Rechtsanwaltsvergütungsgesetzes (RVG). Sie erfahren vor Beginn, womit Sie rechnen müssen. Eine Prüfung vor der Unterschrift ist fast immer günstiger als ein späterer Streit über unklare Klauseln.", en: "The cost depends on the length and complexity of the contract. My hourly rate is €190; as a rule, fees remain within the scope of the German Attorney Remuneration Act (RVG). You will know what to expect before I start. A review before signing is almost always cheaper than a later dispute over unclear clauses." },
+  "faq.q2": { de: "Wer zahlt Anwaltskosten bei Mietrecht?", en: "Who pays the legal fees in a tenancy dispute?" },
+  "faq.a2": { de: "Vor Gericht trägt in Deutschland grundsätzlich die unterlegene Partei die Kosten, auch die gesetzlichen Anwaltskosten der Gegenseite. Bei einem Teilerfolg werden sie aufgeteilt. Außergerichtlich zahlt zunächst jede Seite ihren Anwalt selbst, sofern kein Erstattungsanspruch besteht. Eine Rechtsschutzversicherung kann die Kosten übernehmen, wenn Mietrecht mitversichert ist.", en: "In German court proceedings, the losing party generally bears the costs, including the other side's statutory legal fees. If each side wins in part, the costs are divided. Out of court, each side initially pays its own lawyer unless there is a claim for reimbursement. Legal expenses insurance may cover the costs if it includes tenancy law." },
+  "faq.q3": { de: "Wer zahlt den Anwalt bei Scheidung, wenn man kein Geld hat?", en: "Who pays for the divorce lawyer if you have no money?" },
+  "faq.a3": { de: "Wer die Kosten nicht aufbringen kann, kann beim Familiengericht Verfahrenskostenhilfe beantragen. Der Staat übernimmt die Kosten dann ganz oder gegen Raten. Sonst zahlt jeder Ehegatte seinen eigenen Anwalt, die Gerichtskosten werden in der Regel geteilt. Sind sich beide einig, genügt oft ein Anwalt für den Antragsteller; er vertritt aber nur diesen.", en: "Anyone who cannot afford the costs can apply to the German family court for legal aid (Verfahrenskostenhilfe). The state then covers the costs in full or against instalments. Otherwise each spouse pays their own lawyer and court fees are usually shared. If both agree, one lawyer for the applicant is often enough, but that lawyer represents only the applicant." },
+  "faq.q4": { de: "Was kostet ein Testament beim Anwalt oder Notar?", en: "What does a will cost with a lawyer or a notary?" },
+  "faq.a4": { de: "Beim Notar richtet sich die Gebühr gesetzlich nach dem Wert des Vermögens, beim Anwalt meist nach dem Aufwand. Ein Testament ist auch ohne beide gültig, wenn es vollständig von Hand geschrieben und unterschrieben ist. Beratung lohnt sich vor allem bei Immobilien, Patchworkfamilien oder Vermögen in mehreren Ländern, etwa in Deutschland und Malta.", en: "A German notary's fee is set by law and depends on the value of the estate; a lawyer usually charges by the work involved. Under German law, a will is also valid without either if it is entirely handwritten and signed. Advice is especially worthwhile with real estate, blended families or assets in several countries, such as Germany and Malta." },
+  "faq.q5": { de: "Gibt es auf Malta einen deutschsprachigen Anwalt?", en: "Is there a German-speaking lawyer in Malta?" },
+  "faq.a5": { de: "Ja. Ich bin in Deutschland zugelassener Rechtsanwalt, zusätzlich nach maltesischem Recht registriert und lebe seit 2010 auf Malta. Von der Kanzlei in Mosta aus berate ich Sie auf Deutsch und vertrete Sie vor deutschen Gerichten. Bei Fragen des maltesischen Rechts arbeite ich mit Kollegen vor Ort zusammen.", en: "Yes. I am admitted as a lawyer in Germany, additionally registered under Maltese law, and have lived in Malta since 2010. From the office in Mosta I advise you in German and represent you before German courts. On questions of Maltese law I work with local colleagues." },
 
   "contact.eyebrow": { de: "Kontaktieren Sie uns", en: "Get in Touch" },
   "contact.h2": { de: "Sprechen wir über Ihr Anliegen", en: "Let's Talk About Your Matter" },

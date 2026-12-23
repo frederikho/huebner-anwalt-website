@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /raw/
+
+Sitemap: https://huebneradvocate.com/sitemap.xml

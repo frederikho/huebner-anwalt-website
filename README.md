@@ -42,8 +42,8 @@ Fassung in `assets/i18n-data.js`, nach Seite gruppiert.
 auf den alten Stand zurück. Attribute wie `alt` oder `content` werden über
 `data-i18n-attr="alt:schlüssel"` übersetzt.
 
-Die Sprache wird aus der Browsereinstellung abgeleitet und in `localStorage`
-unter `siteLang` gemerkt.
+Standard ist Deutsch. Wechselt ein Besucher auf Englisch, wird das in
+`localStorage` unter `siteLang` gemerkt.
 
 ## Hosting
 

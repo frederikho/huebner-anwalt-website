@@ -69,6 +69,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--steel);outline-offs
   font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.12;color:var(--slate);
   margin-bottom:1.4rem;text-wrap:balance;
 }
+/* Berufsbezeichnung und Ort gehören zur Hauptüberschrift, sehen aber aus wie die Dachzeile */
+.hero h1 .eyebrow{display:block;font-family:"Source Sans 3",system-ui,sans-serif;font-size:.8rem;line-height:1.5;letter-spacing:.16em}
 .hero h1 em{font-style:italic;color:var(--steel)}
 .hero p.lede{font-size:1.125rem;color:var(--ink-soft);max-width:34em;margin-bottom:2rem}
 .hero-cta{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
@@ -249,3 +251,18 @@ footer.site a:hover{color:var(--limestone)}
 .legal-main .back{display:inline-block;margin-bottom:2rem;font-size:.9rem;color:var(--ink-soft);text-decoration:none}
 .legal-main .back:hover{color:var(--steel)}
 .legal-main strong{color:var(--slate)}
+
+/* ---------- Häufige Fragen ---------- */
+.faq{background:var(--paper)}
+.faq-list{max-width:48rem;border-top:1px solid var(--line)}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list summary{
+  display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;list-style:none;cursor:pointer;
+  padding:1.15rem 0;font-family:"Libre Caslon Text",Georgia,serif;font-size:1.1rem;line-height:1.4;color:var(--slate);
+}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";font-family:"Source Sans 3",sans-serif;font-size:1.4rem;line-height:1;color:var(--limestone-deep)}
+.faq-list details[open] summary::after{content:"–"}
+.faq-list summary:hover{color:var(--steel)}
+.faq-list summary:focus-visible{outline:2px solid var(--steel);outline-offset:3px}
+.faq-list p{padding:0 2.5rem 1.35rem 0;color:var(--ink-soft)}

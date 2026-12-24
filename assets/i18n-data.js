@@ -246,8 +246,8 @@ impressum: {
   },
   "h.responsible": { de: "Inhaltlich Verantwortlicher", en: "Person Responsible for Content" },
   "p.responsible": {
-    de: "gem. § 55 Abs. 2 RStV:<br>\n    Rechtsanwalt und Mediator Dr. jur. Andreas Hübner<br>\n    126, Triq il-Fortizza, MST 4003 Mosta, Malta<br>\n    Telefon: +356 79 5959 66 / +49 (0) 178 444 333 6<br>\n    Telefax: +49 (0) 900 188 71<br>\n    E-Mail: <a href=\"mailto:huebner@anwalt-huebner.com\">huebner@anwalt-huebner.com</a>",
-    en: "pursuant to § 55 (2) RStV:<br>\n    Advocate and mediator Dr. jur. Andreas Hübner<br>\n    126, Triq il-Fortizza, MST 4003 Mosta, Malta<br>\n    Phone: +356 79 5959 66 / +49 (0) 178 444 333 6<br>\n    Fax: +49 (0) 900 188 71<br>\n    Email: <a href=\"mailto:huebner@anwalt-huebner.com\">huebner@anwalt-huebner.com</a>"
+    de: "gem. § 55 Abs. 2 RStV:<br>\n    Rechtsanwalt und Mediator Dr. jur. Andreas Hübner<br>\n    126, Triq il-Fortizza, MST 4003 Mosta, Malta<br>\n    Telefon: +356 79 5959 66 / +49 (0) 178 444 333 6<br>\n    Telefax: +49 (0) 69 900 188 71<br>\n    E-Mail: <a href=\"mailto:huebner@anwalt-huebner.com\">huebner@anwalt-huebner.com</a>",
+    en: "pursuant to § 55 (2) RStV:<br>\n    Advocate and mediator Dr. jur. Andreas Hübner<br>\n    126, Triq il-Fortizza, MST 4003 Mosta, Malta<br>\n    Phone: +356 79 5959 66 / +49 (0) 178 444 333 6<br>\n    Fax: +49 (0) 69 900 188 71<br>\n    Email: <a href=\"mailto:huebner@anwalt-huebner.com\">huebner@anwalt-huebner.com</a>"
   },
   "h.design": { de: "Website-Gestaltung", en: "Website Design" },
   "footer.copyright": { de: "© 2026 Rechtsanwalt Dr. jur. Andreas Hübner · Hübner &amp; Kollegen", en: "© 2026 Advocate Dr. jur. Andreas Hübner · Hübner &amp; Kollegen" },
